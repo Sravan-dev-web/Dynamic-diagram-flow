@@ -1,0 +1,28 @@
+/* Diagram container should fill remaining space */
+.diagram-container {
+  width: 100%;
+  height: 100vh;
+  background-color: #f9fafb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Make the diagram area adjust inside the sidebar layout */
+.main-layout {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Sidebar stays fixed width, diagram takes remaining */
+.sidebar {
+  width: 280px;
+  min-width: 240px;
+}
+
+.diagram-wrapper {
+  flex: 1;
+  height: 100%;
+}
